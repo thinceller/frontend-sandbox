@@ -9,7 +9,7 @@ importers:
       '@typescript-eslint/parser': 5.62.0
       eslint: 8.57.1
       npm-run-all2: 5.0.2
-      prettier: 3.10.2
+      prettier: 3.10.3
       prettier-plugin-organize-imports: 4.3.0
       turbo: 1.10.16
       typescript: 5.9.3
@@ -19,8 +19,8 @@ importers:
       '@typescript-eslint/parser': 5.62.0_k2rwabtyo525wwqr6566umnmhy
       eslint: 8.57.1
       npm-run-all2: 5.0.2
-      prettier: 3.10.2
-      prettier-plugin-organize-imports: 4.3.0_bonfhw3bsarxb32kx2oesu6g2i
+      prettier: 3.10.3
+      prettier-plugin-organize-imports: 4.3.0_gokxetx2x2o2qth67ksi2fiitm
       turbo: 1.10.16
       typescript: 5.9.3
 
@@ -2744,7 +2744,7 @@ packages:
     engines: {node: '>= 0.8.0'}
     dev: true
 
-  /prettier-plugin-organize-imports/4.3.0_bonfhw3bsarxb32kx2oesu6g2i:
+  /prettier-plugin-organize-imports/4.3.0_gokxetx2x2o2qth67ksi2fiitm:
     resolution: {integrity: sha512-FxFz0qFhyBsGdIsb697f/EkvHzi5SZOhWAjxcx2dLt+Q532bAlhswcXGYB1yzjZ69kW8UoadFBw7TyNwlq96Iw==}
     peerDependencies:
       prettier: '>=2.0'
@@ -2754,12 +2754,12 @@ packages:
       vue-tsc:
         optional: true
     dependencies:
-      prettier: 3.10.2
+      prettier: 3.10.3
       typescript: 5.9.3
     dev: true
 
-  /prettier/3.10.2:
-    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
+  /prettier/3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
     dev: true
