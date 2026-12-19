@@ -12,17 +12,17 @@ importers:
       prettier: 3.10.2
       prettier-plugin-organize-imports: 4.3.0
       turbo: 1.10.16
-      typescript: 5.0.4
+      typescript: 5.9.3
     devDependencies:
       '@types/node': 18.15.11
-      '@typescript-eslint/eslint-plugin': 5.57.1_br7hygmfp4pmvzx2i2qslnr45u
-      '@typescript-eslint/parser': 5.57.1_iefaljtug4ytsd5a3rfvfodvxa
+      '@typescript-eslint/eslint-plugin': 5.57.1_s2b55tcuybr75ikvwei7v56hhu
+      '@typescript-eslint/parser': 5.57.1_k2rwabtyo525wwqr6566umnmhy
       eslint: 8.57.1
       npm-run-all2: 5.0.0
       prettier: 3.10.2
-      prettier-plugin-organize-imports: 4.3.0_eyhaj5s2tmyko5r65qykabz4zi
+      prettier-plugin-organize-imports: 4.3.0_bonfhw3bsarxb32kx2oesu6g2i
       turbo: 1.10.16
-      typescript: 5.0.4
+      typescript: 5.9.3
 
   apps/analog-clock:
     specifiers:
@@ -533,7 +533,7 @@ packages:
     resolution: {integrity: sha512-21cFJr9z3g5dW8B0CVI9g2O9beqaThGQ6ZFBqHfwhzLDKUxaqTIy3vnfah/UPkfOiF2pLq+tGz+W8RyCskuslw==}
     dev: true
 
-  /@typescript-eslint/eslint-plugin/5.57.1_br7hygmfp4pmvzx2i2qslnr45u:
+  /@typescript-eslint/eslint-plugin/5.57.1_s2b55tcuybr75ikvwei7v56hhu:
     resolution: {integrity: sha512-1MeobQkQ9tztuleT3v72XmY0XuKXVXusAhryoLuU5YZ+mXoYKZP9SQ7Flulh1NX4DTjpGTc2b/eMu4u7M7dhnQ==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
     peerDependencies:
@@ -545,23 +545,23 @@ packages:
         optional: true
     dependencies:
       '@eslint-community/regexpp': 4.4.0
-      '@typescript-eslint/parser': 5.57.1_iefaljtug4ytsd5a3rfvfodvxa
+      '@typescript-eslint/parser': 5.57.1_k2rwabtyo525wwqr6566umnmhy
       '@typescript-eslint/scope-manager': 5.57.1
-      '@typescript-eslint/type-utils': 5.57.1_iefaljtug4ytsd5a3rfvfodvxa
-      '@typescript-eslint/utils': 5.57.1_iefaljtug4ytsd5a3rfvfodvxa
+      '@typescript-eslint/type-utils': 5.57.1_k2rwabtyo525wwqr6566umnmhy
+      '@typescript-eslint/utils': 5.57.1_k2rwabtyo525wwqr6566umnmhy
       debug: 4.3.4
       eslint: 8.57.1
       grapheme-splitter: 1.0.4
       ignore: 5.2.4
       natural-compare-lite: 1.4.0
       semver: 7.3.8
-      tsutils: 3.21.0_typescript@5.0.4
-      typescript: 5.0.4
+      tsutils: 3.21.0_typescript@5.9.3
+      typescript: 5.9.3
     transitivePeerDependencies:
       - supports-color
     dev: true
 
-  /@typescript-eslint/parser/5.57.1_iefaljtug4ytsd5a3rfvfodvxa:
+  /@typescript-eslint/parser/5.57.1_k2rwabtyo525wwqr6566umnmhy:
     resolution: {integrity: sha512-hlA0BLeVSA/wBPKdPGxoVr9Pp6GutGoY380FEhbVi0Ph4WNe8kLvqIRx76RSQt1lynZKfrXKs0/XeEk4zZycuA==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
     peerDependencies:
@@ -573,10 +573,10 @@ packages:
     dependencies:
       '@typescript-eslint/scope-manager': 5.57.1
       '@typescript-eslint/types': 5.57.1
-      '@typescript-eslint/typescript-estree': 5.57.1_typescript@5.0.4
+      '@typescript-eslint/typescript-estree': 5.57.1_typescript@5.9.3
       debug: 4.3.4
       eslint: 8.57.1
-      typescript: 5.0.4
+      typescript: 5.9.3
     transitivePeerDependencies:
       - supports-color
     dev: true
@@ -589,7 +589,7 @@ packages:
       '@typescript-eslint/visitor-keys': 5.57.1
     dev: true
 
-  /@typescript-eslint/type-utils/5.57.1_iefaljtug4ytsd5a3rfvfodvxa:
+  /@typescript-eslint/type-utils/5.57.1_k2rwabtyo525wwqr6566umnmhy:
     resolution: {integrity: sha512-/RIPQyx60Pt6ga86hKXesXkJ2WOS4UemFrmmq/7eOyiYjYv/MUSHPlkhU6k9T9W1ytnTJueqASW+wOmW4KrViw==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
     peerDependencies:
@@ -599,12 +599,12 @@ packages:
       typescript:
         optional: true
     dependencies:
-      '@typescript-eslint/typescript-estree': 5.57.1_typescript@5.0.4
-      '@typescript-eslint/utils': 5.57.1_iefaljtug4ytsd5a3rfvfodvxa
+      '@typescript-eslint/typescript-estree': 5.57.1_typescript@5.9.3
+      '@typescript-eslint/utils': 5.57.1_k2rwabtyo525wwqr6566umnmhy
       debug: 4.3.4
       eslint: 8.57.1
-      tsutils: 3.21.0_typescript@5.0.4
-      typescript: 5.0.4
+      tsutils: 3.21.0_typescript@5.9.3
+      typescript: 5.9.3
     transitivePeerDependencies:
       - supports-color
     dev: true
@@ -614,7 +614,7 @@ packages:
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
     dev: true
 
-  /@typescript-eslint/typescript-estree/5.57.1_typescript@5.0.4:
+  /@typescript-eslint/typescript-estree/5.57.1_typescript@5.9.3:
     resolution: {integrity: sha512-A2MZqD8gNT0qHKbk2wRspg7cHbCDCk2tcqt6ScCFLr5Ru8cn+TCfM786DjPhqwseiS+PrYwcXht5ztpEQ6TFTw==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
     peerDependencies:
@@ -629,13 +629,13 @@ packages:
       globby: 11.1.0
       is-glob: 4.0.3
       semver: 7.3.8
-      tsutils: 3.21.0_typescript@5.0.4
-      typescript: 5.0.4
+      tsutils: 3.21.0_typescript@5.9.3
+      typescript: 5.9.3
     transitivePeerDependencies:
       - supports-color
     dev: true
 
-  /@typescript-eslint/utils/5.57.1_iefaljtug4ytsd5a3rfvfodvxa:
+  /@typescript-eslint/utils/5.57.1_k2rwabtyo525wwqr6566umnmhy:
     resolution: {integrity: sha512-kN6vzzf9NkEtawECqze6v99LtmDiUJCVpvieTFA1uL7/jDghiJGubGZ5csicYHU1Xoqb3oH/R5cN5df6W41Nfg==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
     peerDependencies:
@@ -646,7 +646,7 @@ packages:
       '@types/semver': 7.3.13
       '@typescript-eslint/scope-manager': 5.57.1
       '@typescript-eslint/types': 5.57.1
-      '@typescript-eslint/typescript-estree': 5.57.1_typescript@5.0.4
+      '@typescript-eslint/typescript-estree': 5.57.1_typescript@5.9.3
       eslint: 8.57.1
       eslint-scope: 5.1.1
       semver: 7.3.8
@@ -2423,7 +2423,7 @@ packages:
     engines: {node: '>= 0.8.0'}
     dev: true
 
-  /prettier-plugin-organize-imports/4.3.0_eyhaj5s2tmyko5r65qykabz4zi:
+  /prettier-plugin-organize-imports/4.3.0_bonfhw3bsarxb32kx2oesu6g2i:
     resolution: {integrity: sha512-FxFz0qFhyBsGdIsb697f/EkvHzi5SZOhWAjxcx2dLt+Q532bAlhswcXGYB1yzjZ69kW8UoadFBw7TyNwlq96Iw==}
     peerDependencies:
       prettier: '>=2.0'
@@ -2434,7 +2434,7 @@ packages:
         optional: true
     dependencies:
       prettier: 3.10.2
-      typescript: 5.0.4
+      typescript: 5.9.3
     dev: true
 
   /prettier/3.10.2:
@@ -2915,14 +2915,14 @@ packages:
     resolution: {integrity: sha512-AEYxH93jGFPn/a2iVAwW87VuUIkR1FVUKB77NwMF7nBTDkDrrT/Hpt/IrCJ0QXhW27jTBDcf5ZY7w6RiqTMw2Q==}
     dev: false
 
-  /tsutils/3.21.0_typescript@5.0.4:
+  /tsutils/3.21.0_typescript@5.9.3:
     resolution: {integrity: sha512-mHKK3iUXL+3UF6xL5k0PEhKRUBKPBCv/+RkEOpjRWxxx27KKRBmmA60A9pgOUvMi8GKhRMPEmjBRPzs2W7O1OA==}
     engines: {node: '>= 6'}
     peerDependencies:
       typescript: '>=2.8.0 || >= 3.2.0-dev || >= 3.3.0-dev || >= 3.4.0-dev || >= 3.5.0-dev || >= 3.6.0-dev || >= 3.6.0-beta || >= 3.7.0-dev || >= 3.7.0-beta'
     dependencies:
       tslib: 1.14.1
-      typescript: 5.0.4
+      typescript: 5.9.3
     dev: true
 
   /turbo-darwin-64/1.10.16:
@@ -3043,6 +3043,12 @@ packages:
   /typescript/5.0.4:
     resolution: {integrity: sha512-cW9T5W9xY37cc+jfEnaUvX91foxtHkza3Nw3wkoF4sSlKn0MONdkdEndig/qPBWXNkmplh3NzayQzCiHM4/hqw==}
     engines: {node: '>=12.20'}
+    hasBin: true
+    dev: true
+
+  /typescript/5.9.3:
+    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
+    engines: {node: '>=14.17'}
     hasBin: true
     dev: true
 
