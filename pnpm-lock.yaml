@@ -59,12 +59,12 @@ importers:
 
   packages/eslint-config-custom:
     specifiers:
-      eslint-config-prettier: 9.1.2
+      eslint-config-prettier: 10.2.0
       eslint-plugin-jsx-a11y: 6.10.2
       eslint-plugin-react: 7.37.5
       eslint-plugin-react-hooks: 4.6.2
     devDependencies:
-      eslint-config-prettier: 9.1.2
+      eslint-config-prettier: 10.2.0
       eslint-plugin-jsx-a11y: 6.10.2
       eslint-plugin-react: 7.37.5
       eslint-plugin-react-hooks: 4.6.2
@@ -1377,8 +1377,8 @@ packages:
     engines: {node: '>=10'}
     dev: true
 
-  /eslint-config-prettier/9.1.2:
-    resolution: {integrity: sha512-iI1f+D2ViGn+uvv5HuHVUamg8ll4tN+JRHGc6IJi4TP9Kl976C57fzPXgseXNs8v0iA8aSJpHsTWjDb9QJamGQ==}
+  /eslint-config-prettier/10.2.0:
+    resolution: {integrity: sha512-cHIX3FC55lfB6ZTW6Gim/z4/y5kXu+GMGvlU8TJ6QzZFMs3M4SPiUvTx1jp8F7lE/hPv0pXAB3J7AcBo/DINvA==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
