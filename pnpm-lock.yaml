@@ -4,7 +4,7 @@ importers:
 
   .:
     specifiers:
-      '@types/node': 18.15.11
+      '@types/node': 18.19.130
       '@typescript-eslint/eslint-plugin': 5.62.0
       '@typescript-eslint/parser': 5.62.0
       eslint: 8.57.1
@@ -14,7 +14,7 @@ importers:
       turbo: 1.10.16
       typescript: 5.9.3
     devDependencies:
-      '@types/node': 18.15.11
+      '@types/node': 18.19.130
       '@typescript-eslint/eslint-plugin': 5.62.0_kvckfxxxcwfm4e6olc54ueh7ua
       '@typescript-eslint/parser': 5.62.0_k2rwabtyo525wwqr6566umnmhy
       eslint: 8.57.1
@@ -486,8 +486,10 @@ packages:
     resolution: {integrity: sha512-wOuvG1SN4Us4rez+tylwwwCV1psiNVOkJeM3AUWUNWg/jDQY2+HE/444y5gc+jBmRqASOm2Oeh5c1axHobwRKQ==}
     dev: true
 
-  /@types/node/18.15.11:
-    resolution: {integrity: sha512-E5Kwq2n4SbMzQOn6wnmBjuK9ouqlURrcZDVfbo9ftDDTFt3nk7ZKK4GMOzoYgnpQJKcxwQw+lGaBvvlMo0qN/Q==}
+  /@types/node/18.19.130:
+    resolution: {integrity: sha512-GRaXQx6jGfL8sKfaIDD6OupbIHBr9jv7Jnaml9tB7l4v068PAOXqfcujMMo5PhbIs6ggR1XODELqahT2R8v0fg==}
+    dependencies:
+      undici-types: 5.26.5
     dev: true
 
   /@types/node/20.19.43:
@@ -3550,6 +3552,10 @@ packages:
       has-bigints: 1.0.2
       has-symbols: 1.1.0
       which-boxed-primitive: 1.1.1
+    dev: true
+
+  /undici-types/5.26.5:
+    resolution: {integrity: sha512-JlCMO+ehdEIKqlFxk6IfVoAUVmgz7cU7zD/h9XZ0qzeosSHmUJVOzSQvvYSYWXkFXC+IfLKSIffhv0sVZup6pA==}
     dev: true
 
   /undici-types/6.21.0:
