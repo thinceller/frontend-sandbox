@@ -10,13 +10,13 @@
   },
   "dependencies": {
     "next": "13.5.11",
-    "react": "^18",
-    "react-dom": "^18"
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "@types/node": "^20",
-    "@types/react": "^18",
-    "@types/react-dom": "^18",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
     "autoprefixer": "^10",
     "eslint-config-custom": "workspace:*",
     "postcss": "^8",
